@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+package-lock.json
+
+# 本地环境
+.env
+*.log
